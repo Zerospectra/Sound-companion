@@ -82,3 +82,5 @@ Rebuilt Release with zero warnings/errors; all 26 regressions passed. Refreshed 
 Removed 0.1.1 and 0.1.2 delivery folders, duplicate app/source ZIPs and stale acceptance notes. After the user closed the remaining process, the original unversioned release was removed too. Only the current 0.2.0 delivery remains. Retained working app: outputs/AudioCompanion-win-x64-0.2.0/AudioCompanion.exe. All build outputs remain local/ignored by Git; user settings and captures were preserved.
 
 Hardware-control parity, interpretable case/charging/health telemetry and audible APO/microphone/sleep-wake acceptance remain open. The app is a software preview suitable for continuation, not a complete mobile-app replacement.
+
+Handoff completion: only the 0.2.0 release folder remains; folder-only verification passed against fresh Release binaries. The handoff was committed locally (7d8af8c). The subsequent agent push failed because Windows blocked Git Credential Manager; a normal Windows-session git push is still required for this update.
