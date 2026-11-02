@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+work/
+outputs/
+.unlazy/
+/GATES.md
+.vs/
+*.user
+*.suo
+*.log
+*.btsnoop
+*.pcap
+*.pcapng
+.env
+.env.*

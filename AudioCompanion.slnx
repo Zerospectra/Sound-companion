@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/AudioCompanion.Core/AudioCompanion.Core.csproj" />
+  <Project Path="src/AudioCompanion.Windows/AudioCompanion.Windows.csproj" />
+  <Project Path="tests/AudioCompanion.Tests/AudioCompanion.Tests.csproj" />
+</Solution>
