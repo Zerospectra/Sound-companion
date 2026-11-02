@@ -8,12 +8,19 @@ A native Windows 11 audio companion built with C#/.NET 10 and WPF. The interface
 
 Open `outputs/AudioCompanion-win-x64-0.2.0/AudioCompanion.exe`. Keep the DLL, JSON and documentation files beside it. The app requires the **.NET 10 Desktop Runtime x64**, already present on the development laptop. See `docs/SETUP.md` for Equalizer APO installation and listening checks.
 
+This is the single current local release. `outputs/` is generated and ignored by Git; the GitHub repository contains source and documentation. Build after cloning to create the executable. Local project folder: `C:\Users\deshi\Documents\Sound companion`.
+
+## Continue development
+
+Read [AGENTS.md](AGENTS.md) and [docs/HANDOFF.md](docs/HANDOFF.md). Claude also has a root `CLAUDE.md` entry point. [MILESTONES.md](MILESTONES.md) records completed milestones and remaining acceptance; [docs/KNOWN-CAPABILITIES.md](docs/KNOWN-CAPABILITIES.md) distinguishes verified features from incomplete hardware controls. The current private remote is [Zerospectra/Sound-companion](https://github.com/Zerospectra/Sound-companion).
+
 ## Build and verify
 
 Install the .NET 10 SDK, then run in PowerShell:
 
 ```powershell
 ./scripts/build.ps1
+node scripts/verify-package.mjs --folder-only
 ```
 
 The build uses Windows Desktop reference assemblies; there are no third-party NuGet dependencies in the app. `scripts/build.ps1` restores, builds with warnings treated as errors, runs the regression executable and publishes a framework-dependent Windows package. It does not install Equalizer APO or change the system audio driver configuration.

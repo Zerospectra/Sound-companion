@@ -5,7 +5,7 @@ if(!(Test-Path "$packageFolder/AudioCompanion.exe")){throw 'Run scripts/build.ps
 $sourceStage=Join-Path $PWD ('work/source-package-'+[Guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path $sourceStage -Force | Out-Null
 $sourceFiles=@(rg --files src tests scripts docs -g '!**/bin/**' -g '!**/obj/**')
-$sourceFiles+=@('AudioCompanion.slnx','Directory.Build.props','NuGet.Config','README.md','THIRD-PARTY-NOTICES.md','MILESTONES.md','.gitignore')
+$sourceFiles+=@('AudioCompanion.slnx','Directory.Build.props','NuGet.Config','README.md','AGENTS.md','CLAUDE.md','THIRD-PARTY-NOTICES.md','MILESTONES.md','.gitignore')
 foreach($sourceFile in $sourceFiles){
  $sourceTarget=Join-Path $sourceStage $sourceFile
  New-Item -ItemType Directory -Path (Split-Path -Parent $sourceTarget) -Force | Out-Null

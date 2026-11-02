@@ -2,6 +2,8 @@
 
 Target: Windows 11; Oraimo SpaceBuds Neo+ (OTW-323P), plus the user's jack-connected headphones.
 
+Current checkpoint (2 November 2026): version 0.2.0, native violet/black acrylic interface, 26 passing regressions. Private GitHub publication succeeded under Zerospectra. Read docs/HANDOFF.md and AGENTS.md for continuation; earlier entries below describe historical releases. Hardware-control verification and audible APO acceptance remain open.
+
 Design amendment: purple and black, specifically deep violet; violet panels, dark backgrounds and lighter violet control highlights replace the original green theme.
 
 ## Milestone 1 — audio and protocol foundation (software checks passed)
@@ -70,3 +72,13 @@ Initialized main in Documents\Sound companion and staged 41 source, documentatio
 ### GitHub publication complete
 Private repository: https://github.com/Zerospectra/Sound-companion
 Published under the GitHub account returned by the machine's Git credential helper.
+
+## Milestone 6 - continuation handoff and current executable (2 November 2026)
+
+Added root AGENTS.md and CLAUDE.md plus docs/HANDOFF.md, and updated README and verification notes. The handoff records the actual standard-SPP success, provisional battery/USB evidence, disabled controls, pending official-app captures and audible APO validation, build commands, data locations and Git credential limitation. GitHub publication under Zerospectra is confirmed by the user's successful script and local origin/main state.
+
+Rebuilt Release with zero warnings/errors; all 26 regressions passed. Refreshed the local 0.2.0 delivery from the new publish and verified EXE/DLL/JSON hashes against it. Added folder-only delivery verification, including equality with current Release binaries/source docs and rejection of extra release folders. Source packaging now includes both agent entry points and the handoff guide.
+
+Removed 0.1.1 and 0.1.2 delivery folders, duplicate app/source ZIPs and stale acceptance notes. After the user closed the remaining process, the original unversioned release was removed too. Only the current 0.2.0 delivery remains. Retained working app: outputs/AudioCompanion-win-x64-0.2.0/AudioCompanion.exe. All build outputs remain local/ignored by Git; user settings and captures were preserved.
+
+Hardware-control parity, interpretable case/charging/health telemetry and audible APO/microphone/sleep-wake acceptance remain open. The app is a software preview suitable for continuation, not a complete mobile-app replacement.

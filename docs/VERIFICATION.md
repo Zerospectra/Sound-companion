@@ -4,7 +4,7 @@
 
 - Release build: zero warnings, zero errors.
 - Regression executable: 26 checks passed, covering profile storage, DSP/headroom, APO preservation/restoration, protocol framing, capture parsing, stale values and authentication reflection rejection.
-- App/source archives: entries decompressed and compared against current files by scripts/verify-package.mjs.
+- App/source archives were decompressed and compared against current files during delivery. Obsolete/duplicate archives are removed at the handoff checkpoint; `node scripts/verify-package.mjs --folder-only` verifies the retained release against current Release binaries and source documentation. `scripts/package.ps1` can recreate archives later.
 - Machine-specific gate evidence and raw device logs are excluded from source delivery and Git.
 
 ## Native interface evidence
@@ -24,6 +24,9 @@ The 0.2.0 WPF window was opened and inspected on Windows 11. The home screen use
 - Official-app captures and verified read/write/readback for ANC, game mode, Sound360, onboard EQ, gestures and finder.
 - Independent battery mapping and charging/docking/lid/health telemetry if exposed.
 - Equalizer APO installation/registration and audible EQ/bypass across browser/music/game and Bluetooth/jack/USB outputs; microphone and sleep/wake behaviour.
-- GitHub publication under the Windows machine account; agent access to its credential helper was denied. The prepared publishing script must run in the user's normal Windows session.
+
+## Repository publication
+
+The user successfully ran the publishing script under Windows GitHub account Zerospectra. The private repository is https://github.com/Zerospectra/Sound-companion; the publication milestone commit is f8c4283. Later local changes require their own successful push.
 
 Acceptance ledger: 4 met, 2 pending, 0 abandoned. Hardware and listening acceptance remain open. No unverified hardware setting writes are enabled.
