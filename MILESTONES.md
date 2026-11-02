@@ -66,3 +66,7 @@ Repository publication: the local source is prepared for Git; generated packages
 
 ### Local Git repository prepared
 Initialized main in Documents\Sound companion and staged 41 source, documentation and script files. Generated artifacts and diagnostic/capture data are excluded. GitHub creation and push are still pending the Windows credential-session handoff.
+
+### GitHub publication complete
+Private repository: https://github.com/Zerospectra/Sound-companion
+Published under the GitHub account returned by the machine's Git credential helper.
