@@ -58,8 +58,6 @@ This file is updated after each milestone and significant validation finding.
 
 ## Milestone 5 - glass interface and project relocation (implemented)
 
-Moved all project contents into C:\Users\deshi\Documents\Sound companion. The original generated directory remains empty because the chat holds its directory handle.
-
 Version 0.2.0 replaces the dense shell with a clean Galaxy Buds Client-inspired layout: native Windows 11 desktop acrylic, deep-violet/black translucent panels, compact icon navigation, a device/battery card and simple settings rows. The earbud illustrations are original vector shapes; no Galaxy Buds Client image assets were copied. EQ, profiles, backend setup, capture tools and diagnostics remain accessible. Unverified and stale battery values remain labelled; an ambiguous zero case byte is not presented as a measured case level on Home.
 
 Native inspection confirmed Home, Equalizer, Device controls, Diagnostics and System navigation and Back to home. Flat reset all seven gains and updated headroom. Fixed selected-page accessibility and added dark scrollbars. Ctrl+Q closed the application. Release and archive checks are recorded in docs/VERIFICATION.md. Hardware parity and audible APO validation remain pending.

@@ -2,8 +2,7 @@
 
 ## Where to continue
 
-Local project: `C:\Users\deshi\Documents\Sound companion`.
-Private source repository: https://github.com/Zerospectra/Sound-companion (main).
+Source repository: https://github.com/Zerospectra/Sound-companion (main).
 The user successfully published the initial source and milestone commit `f8c4283` from their normal Windows PowerShell. The original Codex-generated directory is empty; use this relocated checkout.
 
 Run `outputs/AudioCompanion-win-x64-0.2.0/AudioCompanion.exe`. Keep its DLLs/JSON files and notices together. The laptop has the required .NET 10 Desktop Runtime x64. Build outputs are ignored by Git; another checkout needs `./scripts/build.ps1`.

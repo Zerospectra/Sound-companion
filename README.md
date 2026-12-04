@@ -1,18 +1,32 @@
 # Sound Companion
 
-A native Windows 11 audio companion built with C#/.NET 10 and WPF. The interface uses black and deep violet with Windows 11 acrylic glass, translucent cards and a compact icon sidebar. Profiles, captures and diagnostics stay local.
+An unofficial, open-source Windows 11 companion app for **Oraimo SpaceBuds Neo+** earbuds (Jieli-based), built with C#/.NET 10 and WPF. System-wide EQ via Equalizer APO, saved profiles, PC spatial widening, battery readout and Bluetooth diagnostics. Everything stays local: no account, no telemetry.
 
-**Current delivery is a hardware-validation build.** The desktop app, profiles, DSP generator, APO configuration integration and capture tools are implemented. Neo+ hardware control writes are disabled until commands are verified on the actual device. This is not a completed replacement for the Oraimo mobile app yet.
+> **Not affiliated with Oraimo or Jieli.** Trademarks belong to their owners. Use at your own risk.
+
+<!-- TODO: add a screenshot or GIF of the app here -->
+
+## Status
+
+**Hardware-validation build (v0.2.0).** The desktop app, profiles, DSP generator, Equalizer APO integration and capture tools work. Earbud setting *writes* are disabled until each command is verified on real hardware. See [docs/KNOWN-CAPABILITIES.md](docs/KNOWN-CAPABILITIES.md) for what is verified and what isn't.
+
+## Contributing
+
+Help is most useful in these areas:
+
+- **Protocol captures.** If you own a Neo+ or another Jieli-based Oraimo model, follow [docs/CAPTURE-GUIDE.md](docs/CAPTURE-GUIDE.md) to record official-app traffic so commands can be verified.
+- **Other models.** Support for more Oraimo or Jieli earbuds.
+- **Testing.** Report how EQ and battery readings behave on your setup.
+
+Open an issue before large changes.
 
 ## Run
 
-Open `outputs/AudioCompanion-win-x64-0.2.0/AudioCompanion.exe`. Keep the DLL, JSON and documentation files beside it. The app requires the **.NET 10 Desktop Runtime x64**, already present on the development laptop. See `docs/SETUP.md` for Equalizer APO installation and listening checks.
-
-This is the single current local release. `outputs/` is generated and ignored by Git; the GitHub repository contains source and documentation. Build after cloning to create the executable. Local project folder: `C:\Users\deshi\Documents\Sound companion`.
+Download the latest build from the Releases page, or build from source (below). The app needs the **.NET 10 Desktop Runtime x64**. See [docs/SETUP.md](docs/SETUP.md) for Equalizer APO installation and listening checks.
 
 ## Continue development
 
-Read [AGENTS.md](AGENTS.md) and [docs/HANDOFF.md](docs/HANDOFF.md). Claude also has a root `CLAUDE.md` entry point. [MILESTONES.md](MILESTONES.md) records completed milestones and remaining acceptance; [docs/KNOWN-CAPABILITIES.md](docs/KNOWN-CAPABILITIES.md) distinguishes verified features from incomplete hardware controls. The current private remote is [Zerospectra/Sound-companion](https://github.com/Zerospectra/Sound-companion).
+Read [AGENTS.md](AGENTS.md) and [docs/HANDOFF.md](docs/HANDOFF.md). Claude also has a root `CLAUDE.md` entry point. [MILESTONES.md](MILESTONES.md) records completed milestones and remaining acceptance; [docs/KNOWN-CAPABILITIES.md](docs/KNOWN-CAPABILITIES.md) distinguishes verified features from incomplete hardware controls.
 
 ## Build and verify
 
@@ -45,3 +59,7 @@ Battery percentage does not establish health or case state. Unverified mappings 
 Windows discovery found the SpaceBuds Neo+, its serial services, and Realtek output. Windows' cached Bluetooth battery property yielded 60% during validation. The direct local probe on the standard SPP service completed mutual authentication and returned target information, an attribute table and provisional earbud battery values of 60%/50%. The vendor JL_SPP endpoint echoed requests; reflection is now explicitly rejected. Full settings control remains unverified. A controlled unplug/replug test found no new USB data interface. See `docs/KNOWN-CAPABILITIES.md` and `docs/CAPTURE-GUIDE.md`.
 
 Authentication constants and algorithm were ported from the Apache-2.0 `Desmond123-arch/spacebuds-ctl` project, which credits Jieli's published implementation. See `THIRD-PARTY-NOTICES.md`. This app is not affiliated with Oraimo or Jieli.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
